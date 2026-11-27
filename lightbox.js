@@ -15,7 +15,7 @@ images.forEach(img => {
         frame.className = 'lightbox-frame';
 
         const enlargedImg = document.createElement('img');
-        enlargedImg.src = img.src;
+        enlargedImg.src = img.dataset.full || img.src;
         enlargedImg.alt = img.alt;
         enlargedImg.className = 'lightbox-image';
 
