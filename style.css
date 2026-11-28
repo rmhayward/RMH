@@ -1,27 +1,18 @@
-/*HOMEPAGE STYLESHEET*/
+/* HOMEPAGE STYLESHEET */
 
 /* HOMEPAGE FONTS */
 @font-face {
-    font-family: 'homeBlackMetal';
+    font-family: 'blackMetal';
     src: url('/fonts/blackMetal.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 
 @font-face {
-    font-family: 'homeLemonDrop';
+    font-family: 'lemonDrop';
     src: url('/fonts/lemonDrop.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
-}
-
-/* INDIVIDUAL FONTS */
-.photography-font {
-    font-family: 'homeBlackMetal', sans-serif;
-}
-
-.film-font {
-    font-family: 'homeLemonDrop', sans-serif;
 }
 
 /* GENERAL BODY */
@@ -145,7 +136,7 @@ body {
     transition: filter 0.1s ease;
 }
 
-/* Text centred over each photograph */
+/* TEXT CENTRED OVER EACH PHOTOGRAPH */
 .gallery-link span {
     position: absolute;
     inset: 0;
@@ -158,16 +149,16 @@ body {
 }
 
 .gallery-link span.photography-font {
-    font-family: 'homeBlackMetal', sans-serif;
+    font-family: 'blackMetal', sans-serif !important;
 }
 
 .gallery-link span.film-font {
-    font-family: 'homeLemonDrop', sans-serif;
+    font-family: 'lemonDrop', sans-serif !important;
     color: #D45A35 !important;
     font-size: 70px !important;
 }
 
-/* Hover effect */
+/* HOVER EFFECT */
 .gallery-link:hover img {
     filter: brightness(0.10);
 }
@@ -285,7 +276,6 @@ body {
         margin: 8px;
     }
 
-    /* Banner on its own row, links underneath */
     .top-banner {
         display: grid;
         grid-template-columns: 1fr 1fr;
