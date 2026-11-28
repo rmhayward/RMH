@@ -1,14 +1,27 @@
 /*HOMEPAGE STYLESHEET*/
 
-/* FONTS */
+/* HOMEPAGE FONTS */
 @font-face {
-    font-family: 'lemonDrop';
-    src: url('fonts/lemonDrop.ttf') format('truetype');
+    font-family: 'homeBlackMetal';
+    src: url('/fonts/blackMetal.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
 }
 
 @font-face {
-    font-family: 'blackMetal';
-    src: url('fonts/blackMetal.ttf') format('truetype');
+    font-family: 'homeLemonDrop';
+    src: url('/fonts/lemonDrop.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* INDIVIDUAL FONTS */
+.photography-font {
+    font-family: 'homeBlackMetal', sans-serif;
+}
+
+.film-font {
+    font-family: 'homeLemonDrop', sans-serif;
 }
 
 /* GENERAL BODY */
@@ -16,14 +29,6 @@ body {
     background-color: #F0E8CC;
 }
 
-/* INDIVIDUAL FONTS */
-.photography-font {
-    font-family: 'blackMetal', sans-serif;
-}
-
-.film-font {
-    font-family: 'lemonDrop', sans-serif;
-}
 
 /* TOP BANNER */
 .top-banner {
