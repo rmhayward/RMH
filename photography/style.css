@@ -112,7 +112,7 @@ body {
     margin: 0 auto;
 }
 
-.gallery-link, {
+.gallery-link {
     position: relative;
     display: block;
     width: 100%;
@@ -150,9 +150,16 @@ body {
     text-align: center;
 }
 
-#about .activityHeader {
-    margin-top: 50px;
-    margin-bottom: 30px;
+/* HOME LINK */
+.home-link {
+    grid-column: 2;
+    justify-self: center;
+    text-decoration: none;
+    color: #9E56DB;
+}
+
+.home-link h1 {
+    margin: 10px 0;
 }
 
 /* GALLERY */
@@ -321,6 +328,10 @@ body {
         width: calc(100% - 20px);
         max-width: 420px;
         gap: 18px;
+    }
+
+    .home-link {
+        grid-column: 1;
     }
 
     .gallery-link span {
