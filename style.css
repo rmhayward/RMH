@@ -148,10 +148,17 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'blackMetal', sans-serif;
     font-size: 60px;
     color: #9E56DB;
     text-align: center;
+}
+
+.gallery-link span.photography-font {
+    font-family: 'blackMetal', sans-serif;
+}
+
+.gallery-link span.film-font {
+    font-family: 'lemonDrop', sans-serif;
 }
 
 /* Hover effect */
