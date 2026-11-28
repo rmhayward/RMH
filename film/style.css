@@ -52,7 +52,7 @@ body {
     font-size: 35px;
     font-weight: normal;
     text-decoration: none;
-    color: #9E56DB;
+    color: #D45A35
     letter-spacing: -1px;
 }
 
@@ -60,7 +60,7 @@ body {
 .activityHeader {
     font-family: 'lemonDrop', sans-serif;
     font-size: 80px;
-    color: #9E56DB;
+    color: #D45A35
     font-weight: normal;
     text-align: center;
     line-height: 1;
@@ -72,7 +72,7 @@ body {
 .aboutMe {
     font-family: 'lemonDrop', sans-serif;
     font-size: 80px;
-    color: #9E56DB;
+    color: #D45A35
     font-weight: normal;
     text-align: center;
     line-height: 1;
@@ -83,7 +83,7 @@ body {
 
 .aboutMe a {
     text-decoration: none;
-    color: #9E56DB;
+    color: #D45A35
 }
 
 /* HOME PAGE (ONE IMAGE) */
@@ -136,7 +136,7 @@ body {
     align-items: center;
     font-family: 'lemonDrop', sans-serif;
     font-size: 60px;
-    color: #9E56DB;
+    color: #D45A35
     text-align: center;
 }
 
