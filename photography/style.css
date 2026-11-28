@@ -112,7 +112,7 @@ body {
     margin: 0 auto;
 }
 
-.gallery-link, .home-link {
+.gallery-link, {
     position: relative;
     display: block;
     width: 100%;
@@ -128,7 +128,7 @@ body {
 }
 
 /* Text centred over each photograph */
-.gallery-link span {
+.gallery-link, .home-link span {
     position: absolute;
     inset: 0;
     display: flex;
