@@ -159,11 +159,11 @@ body {
 }
 
 .gallery-link span.photography-font {
-    font-family: 'blackMetal', sans-serif;
+    font-family: 'homeBlackMetal', sans-serif;
 }
 
 .gallery-link span.film-font {
-    font-family: 'lemonDrop', sans-serif;
+    font-family: 'homeLemonDrop', sans-serif;
     color: #D45A35 !important;
     font-size: 70px !important;
 }
