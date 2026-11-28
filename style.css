@@ -164,6 +164,8 @@ body {
 
 .gallery-link span.film-font {
     font-family: 'lemonDrop', sans-serif;
+    color: #D45A35 !important;
+    font-size: 70px !important;
 }
 
 /* Hover effect */
