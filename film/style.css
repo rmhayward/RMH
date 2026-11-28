@@ -1,9 +1,9 @@
-/*PHOTOGRPAHY STYLESHEET*/
+/*FILM STYLESHEET*/
 
 /* GENERAL BODY */
 @font-face {
     font-family: 'blackMetal';
-    src: url('../fonts/cinema.otf') format('opentype');
+    src: url('../fonts/lemonDrop.ttf') format('truetype');
 }
 
 body {
