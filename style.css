@@ -1,4 +1,3 @@
-```css
 /*HOMEPAGE STYLESHEET*/
 
 /* HOMEPAGE FONTS */
@@ -146,7 +145,7 @@ body {
     transition: filter 0.1s ease;
 }
 
-/* TEXT CENTRED OVER EACH PHOTOGRAPH */
+/* Text centred over each photograph */
 .gallery-link span {
     position: absolute;
     inset: 0;
@@ -159,16 +158,16 @@ body {
 }
 
 .gallery-link span.photography-font {
-    font-family: 'homeBlackMetal' !important;
+    font-family: 'homeBlackMetal', sans-serif;
 }
 
 .gallery-link span.film-font {
     font-family: 'homeLemonDrop', sans-serif;
-    color: #D45A35;
-    font-size: 70px;
+    color: #D45A35 !important;
+    font-size: 70px !important;
 }
 
-/* HOVER EFFECT */
+/* Hover effect */
 .gallery-link:hover img {
     filter: brightness(0.10);
 }
@@ -187,3 +186,214 @@ body {
 .column {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.column img {
+    display: block;
+    width: calc((100% - 90px) / 4);
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+/* LIGHTBOX */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0);
+    z-index: 9999;
+    cursor: zoom-out;
+    transition: background 0.3s ease;
+}
+
+.lightbox.open {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.lightbox-frame {
+    position: fixed;
+    overflow: hidden;
+    transform-origin: top left;
+    transition:
+        left 0.35s ease,
+        top 0.35s ease,
+        width 0.35s ease,
+        height 0.35s ease;
+}
+
+.lightbox-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ORIGINAL SMALL-SCREEN RULES */
+@media (max-width: 700px) {
+    .steps {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    .gallery-link span {
+        font-size: 45px;
+    }
+
+    .column img {
+        width: calc((100% - 30px) / 2);
+    }
+}
+
+/* TABLETS */
+@media (max-width: 900px) {
+
+    .activityHeader,
+    .aboutMe {
+        font-size: 60px;
+        margin-top: 60px;
+        margin-bottom: 35px;
+    }
+
+    .top-banner a {
+        font-size: 28px;
+    }
+
+    .main {
+        gap: 15px;
+        width: calc(100% - 30px);
+    }
+
+    .column {
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .column img {
+        width: calc((100% - 30px) / 3);
+    }
+}
+
+/* PHONES */
+@media (max-width: 600px) {
+
+    body {
+        margin: 8px;
+    }
+
+    /* Banner on its own row, links underneath */
+    .top-banner {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .header-central {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        height: 55px;
+    }
+
+    #banner {
+        height: 55px;
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+    #navigation-left {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    #navigation-right {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    #navigation-left,
+    #navigation-right {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+        min-width: 0;
+        padding: 5px 0;
+        gap: 10px;
+    }
+
+    .top-banner a {
+        display: block;
+        font-size: clamp(15px, 4vw, 19px);
+        letter-spacing: 0;
+        white-space: nowrap;
+    }
+
+    .activityHeader,
+    .aboutMe {
+        font-size: clamp(38px, 10vw, 52px);
+        margin-top: 35px;
+        margin-bottom: 25px;
+    }
+
+    .main {
+        grid-template-columns: 1fr;
+        width: calc(100% - 20px);
+        max-width: 420px;
+        gap: 18px;
+    }
+
+    .gallery-link span {
+        font-size: clamp(38px, 10vw, 50px);
+    }
+
+    .column {
+        gap: 10px;
+        padding: 0 5px;
+    }
+
+    .column img {
+        width: calc((100% - 10px) / 2);
+    }
+
+    .lightbox-frame {
+        max-width: 100vw;
+        max-height: 100vh;
+    }
+
+    .lightbox-image {
+        object-fit: contain;
+    }
+}
+
+/* VERY NARROW PHONES */
+@media (max-width: 360px) {
+
+    .top-banner a {
+        font-size: 14px;
+    }
+
+    #banner {
+        height: 50px;
+    }
+
+    .header-central {
+        height: 50px;
+    }
+
+    .activityHeader,
+    .aboutMe {
+        font-size: 36px;
+    }
+
+    .column img {
+        width: 100%;
+    }
+}
