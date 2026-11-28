@@ -159,7 +159,8 @@ body {
 }
 
 .gallery-link span.photography-font {
-    font-family: 'homeBlackMetal', sans-serif !important;
+    font-family: 'homeBlackMetal' !important;
+    font-size: 60px;
 }
 
 .gallery-link span.film-font {
