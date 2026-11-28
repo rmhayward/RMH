@@ -2,7 +2,7 @@
 /* GENERAL BODY */
 @font-face {
     font-family: 'blackMetal';
-    src: url('fonts/blackMetal.ttf') format('truetype');
+    src: url('../fonts/blackMetal.ttf') format('truetype');
 }
 
 body {
