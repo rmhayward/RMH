@@ -8,7 +8,7 @@
 
 body {
     background-color: #F0E8CC;
-    font-family: 'cinema', sans-serif;
+    font-family: 'lemonDrop', sans-serif;
 }
 
 /* TOP BANNER */
@@ -48,7 +48,7 @@ body {
 }
 
 .top-banner a {
-    font-family: 'blackMetal', sans-serif;
+    font-family: 'lemonDrop', sans-serif;
     font-size: 35px;
     font-weight: normal;
     text-decoration: none;
@@ -58,7 +58,7 @@ body {
 
 /* HEADINGS */
 .activityHeader {
-    font-family: 'blackMetal', sans-serif;
+    font-family: 'lemonDrop', sans-serif;
     font-size: 80px;
     color: #9E56DB;
     font-weight: normal;
@@ -70,7 +70,7 @@ body {
 }
 
 .aboutMe {
-    font-family: 'blackMetal', sans-serif;
+    font-family: 'lemonDrop', sans-serif;
     font-size: 80px;
     color: #9E56DB;
     font-weight: normal;
@@ -134,7 +134,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'blackMetal', sans-serif;
+    font-family: 'lemonDrop', sans-serif;
     font-size: 60px;
     color: #9E56DB;
     text-align: center;
