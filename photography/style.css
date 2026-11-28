@@ -128,7 +128,7 @@ body {
 }
 
 /* Text centred over each photograph */
-.gallery-link, .home-link span {
+.gallery-link span {
     position: absolute;
     inset: 0;
     display: flex;
@@ -146,7 +146,7 @@ body {
 }
 
 /* ABOUT */
-#about {
+#about, .home-link {
     text-align: center;
 }
 
