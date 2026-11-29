@@ -17,7 +17,7 @@
 
 @font-face {
     font-family: 'inspectorGrad';
-    src: url('/fonts/inspectorGrad.ttf') format('truetype');
+    src: url('fonts/inspectorGrad.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
