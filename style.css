@@ -16,8 +16,8 @@
 }
 
 @font-face {
-    font-family: 'inspectorGrad';
-    src: url('fonts/inspectorGrad.ttf') format('truetype');
+    font-family: 'inspectorCon';
+    src: url('fonts/inspectorCon.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
@@ -166,7 +166,7 @@ body {
 }
 
 .gallery-link span.web-font {
-    font-family: 'inspectorGrad', sans-serif !important;
+    font-family: 'inspectorCon', sans-serif !important;
     color: #314191 !important;
     font-size: 70px !important;
 }
