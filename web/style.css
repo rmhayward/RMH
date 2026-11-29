@@ -1,14 +1,14 @@
-/*FILM STYLESHEET*/
+/*WEB STYLESHEET*/
 
 /* GENERAL BODY */
 @font-face {
-    font-family: 'lemonDrop';
-    src: url('../fonts/lemonDrop.ttf') format('truetype');
+    font-family: 'inspectorGrad';
+    src: url('../fonts/inspectorGrad.ttf') format('truetype');
 }
 
 body {
     background-color: #F0E8CC;
-    font-family: 'lemonDrop', sans-serif;
+    font-family: 'inspectorGrad', sans-serif;
 }
 
 /* TOP BANNER */
@@ -48,19 +48,19 @@ body {
 }
 
 .top-banner a {
-    font-family: 'lemonDrop', sans-serif;
+    font-family: 'inspectorGrad', sans-serif;
     font-size: 35px;
     font-weight: normal;
     text-decoration: none;
-    color: #D45A35
+    color: #314191
     letter-spacing: -1px;
 }
 
 /* HEADINGS */
 .activityHeader {
-    font-family: 'lemonDrop', sans-serif;
+    font-family: 'inspectorGrad', sans-serif;
     font-size: 80px;
-    color: #D45A35
+    color: #314191
     font-weight: normal;
     text-align: center;
     line-height: 1;
@@ -70,9 +70,9 @@ body {
 }
 
 .aboutMe {
-    font-family: 'lemonDrop', sans-serif;
+    font-family: 'inspectorGrad', sans-serif;
     font-size: 80px;
-    color: #D45A35
+    color: #314191
     font-weight: normal;
     text-align: center;
     line-height: 1;
@@ -83,7 +83,7 @@ body {
 
 .aboutMe a {
     text-decoration: none;
-    color: #D45A35
+    color: #314191
 }
 
 /* HOME PAGE (ONE IMAGE) */
@@ -134,9 +134,9 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-family: 'lemonDrop', sans-serif;
+    font-family: 'inspectorGrad', sans-serif;
     font-size: 60px;
-    color: #D45A35
+    color: #314191
     text-align: center;
 }
 
