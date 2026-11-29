@@ -15,6 +15,13 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: 'inspectorGrad';
+    src: url('/fonts/inspectorGrad.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 /* GENERAL BODY */
 body {
     background-color: #F0E8CC;
@@ -157,6 +164,13 @@ body {
     color: #D45A35 !important;
     font-size: 70px !important;
 }
+
+.gallery-link span.web-font {
+    font-family: 'inspectorGrad', sans-serif !important;
+    color: #D45A35 !important;
+    font-size: 70px !important;
+}
+
 
 /* HOVER EFFECT */
 .gallery-link:hover img {
